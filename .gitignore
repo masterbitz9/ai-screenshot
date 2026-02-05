@@ -53,3 +53,5 @@ playground.xcworkspace
 
 ### SwiftLint
 .swiftlint_cache/
+config.bat
+node_modules
